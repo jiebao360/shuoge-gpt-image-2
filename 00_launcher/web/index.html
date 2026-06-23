@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>微辰启动器 Web</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <h1>微辰启动器</h1>
+        <p id="modeStatus">● 当前：文生图</p>
+      </div>
+      <div class="top-actions">
+        <button id="topGenerate" class="btn btn-primary">启动生成</button>
+        <button id="openHistory" class="btn">历史目录</button>
+        <button id="openOutputs" class="btn">输出目录</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="left">
+        <div class="tile-row" id="modeTiles"></div>
+
+        <section class="panel prompt-panel">
+          <div class="panel-head">
+            <strong>项目预设</strong>
+            <span>一键恢复白酒详情图现场</span>
+          </div>
+          <div class="preset-row">
+            <select id="presetSelect" aria-label="项目预设"></select>
+            <button id="applyPreset" class="btn btn-primary">恢复预设</button>
+          </div>
+          <label class="check-row">
+            <input id="includeLastOutput" type="checkbox" />
+            <span>把上一版成图作为第 3 张参考图一起带上</span>
+          </label>
+          <div id="presetDesc" class="tiny"></div>
+          <div id="presetLastOutput" class="tiny"></div>
+        </section>
+
+        <section class="panel prompt-panel">
+          <div class="panel-head">
+            <strong>提示词</strong>
+            <span id="promptCount">0 字 · 1 行</span>
+          </div>
+          <textarea id="promptBox" placeholder="在这里输入长提示词..." spellcheck="false"></textarea>
+        </section>
+
+        <section class="panel size-panel">
+          <div class="panel-head">
+            <strong>尺寸选择</strong>
+            <span>含全部 bat 预设</span>
+          </div>
+          <div class="ratio-grid" id="ratioGrid"></div>
+          <div class="custom-row">
+            <input id="customSize" placeholder="1200x1600" />
+            <button id="useCustomSize" class="btn">使用自定义尺寸</button>
+          </div>
+        </section>
+
+        <section class="panel log-panel">
+          <div class="panel-head">
+            <strong>日志</strong>
+          </div>
+          <pre id="logBox">启动中...</pre>
+        </section>
+      </section>
+
+      <aside class="right">
+        <section class="panel">
+          <div class="panel-head">
+            <strong>输出图库</strong>
+            <span>生成完成后显示本次图片</span>
+          </div>
+          <div class="preview-wrap">
+            <img id="previewImage" alt="preview" />
+          </div>
+          <div id="outputPath" class="tiny"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><strong>模式</strong></div>
+          <div class="switch-row">
+            <button id="modeT2I" class="btn btn-active">文生图</button>
+            <button id="modeI2I" class="btn">图生图</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><strong>提示词来源</strong></div>
+          <div class="column-actions">
+            <button id="reuseLastPrompt" class="btn">复用上次</button>
+            <button id="shortPrompt" class="btn">短提示词</button>
+            <button id="editLastPrompt" class="btn">编辑上次</button>
+            <button id="newLongPrompt" class="btn">新增长提示词</button>
+            <button id="importTxt" class="btn">导入 TXT</button>
+            <input id="txtFileInput" type="file" accept=".txt,text/plain" hidden />
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><strong>API Key</strong></div>
+          <input id="apiKeyInput" type="password" autocomplete="off" placeholder="输入 AinaibaHub API Key" />
+          <button id="saveKey" class="btn">保存 Key</button>
+        </section>
+
+        <section class="panel ref-panel">
+          <div class="panel-head">
+            <strong>参考图管理</strong>
+            <span>拖入 / 粘贴 / 排序 / 删除</span>
+          </div>
+          <div class="ref-actions">
+            <button id="addRef" class="btn">添加参考图</button>
+            <button id="viewRef" class="btn">查看</button>
+            <button id="removeRef" class="btn">删除</button>
+            <button id="moveRefUp" class="btn">上移</button>
+            <button id="moveRefDown" class="btn">下移</button>
+            <input id="refFileInput" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden />
+          </div>
+          <div id="refDropZone" class="ref-drop">拖拽图片到这里，或 Ctrl/Cmd+V 粘贴</div>
+          <div id="refList" class="ref-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><strong>进度</strong></div>
+          <div class="progress-text" id="progressText">待开始</div>
+          <div class="progress-bar"><div id="progressInner"></div></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

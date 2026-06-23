@@ -1,0 +1,21 @@
+{
+  "name": "shuoge-gpt-image-2",
+  "version": "2.2.0",
+  "description": "硕哥 GPT-Image-2 出图工具：基于 AinaibaHub GPT-Image-2 的文生图/图生图工作流，含 Web GUI、命令行脚本、跨平台启动器、长提示词管理与项目预设。",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node generate-image-unified-mode.js",
+    "mac": "bash ./01_tools/run_gpt-image-2_v2_2_mac.sh",
+    "web": "node ./00_launcher/web_gui_server.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "gpt-image-2",
+    "text-to-image",
+    "image-to-image",
+    "ai-image",
+    "openclaw-skill",
+    "ainaibahub"
+  ]
+}

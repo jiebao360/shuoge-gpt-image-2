@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "yushan-libin",
+      "name": "御膳礼宾",
+      "description": "白酒详情长图工作流：1:3、默认长提示词、先 key_refs 再 info_refs，可选带上上一版成图继续细化。",
+      "mode": "i2i",
+      "ratioLabel": "1:3",
+      "imageSize": "1536x4608",
+      "promptTemplateFile": "config/project_presets/yushan-libin.prompt.txt",
+      "defaultIncludeLastOutput": true,
+      "baseReferences": [
+        {
+          "name": "key_refs.png",
+          "path": "temp/gpt2_refs/key_refs.png"
+        },
+        {
+          "name": "info_refs.png",
+          "path": "temp/gpt2_refs/info_refs.png"
+        }
+      ]
+    }
+  ]
+}

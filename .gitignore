@@ -1,0 +1,16 @@
+# Secrets & local config
+config/api_key.txt
+config/last_prompt.txt
+config/last_output_image.txt
+
+# Generated output / runtime dirs
+outputs/
+history/
+temp/
+tmp/
+prompt_files/
+
+# OS / editor
+.DS_Store
+*.log
+node_modules/

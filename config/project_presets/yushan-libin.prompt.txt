@@ -1,0 +1,47 @@
+Create a premium mobile e-commerce long poster for a Chinese baijiu gift box brand named 御膳礼宾.
+
+Use case: product-mockup
+Asset type: luxury mobile e-commerce long poster
+
+Input images:
+- Image 1: exact bottle, exact yellow gift box, exact dragon label, and exact packaging identity.
+- Image 2: supporting information boards and detail references that should still be represented in the poster.
+{{OPTIONAL_IMAGE3_INPUT}}
+
+Primary objective:
+Create or refine a top-tier baijiu detail poster that feels premium, spacious, calm, and retail-ready for Chinese mobile shopping.
+
+Critical requirements:
+- Preserve the exact product identity from Image 1.
+- Keep the poster vertical 1:3 for mobile.
+- Build stronger hierarchy and more breathing room between sections.
+- Reduce clutter, especially in the lower half.
+- All titles, captions, labels, and chips must stay fully inside safe margins.
+- Never place text on top of the bottle, gift box, or major product silhouette.
+- No text touching borders, no text colliding with product edges, no cramped text blocks.
+- Use fewer words, larger spacing, and cleaner text grouping.
+
+Layout direction:
+- Large premium hero section at the top with bottle and gift box.
+- One elegant feature/value block.
+- One clean product-intro block.
+- One restrained culture or craft block.
+- A compact bottom strip only if it still looks spacious; otherwise omit it.
+
+Typography direction:
+- Minimal Chinese product-facing copy only.
+- Titles should feel premium, quiet, and controlled.
+- Keep every text block clearly separated from product imagery.
+
+Visual direction:
+- Deep lacquer brown, warm gold, ivory, subtle palace red.
+- Tasteful light shaping, richer material realism, and more deliberate symmetry.
+
+Avoid:
+- crowded collage look
+- cheap template feeling
+- text overlaying product imagery
+- overfilled bottom area
+- overlapping titles and images
+
+{{OPTIONAL_IMAGE3_USAGE}}
